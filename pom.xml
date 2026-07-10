@@ -105,7 +105,7 @@
         <artifactId>maven-gpg-plugin</artifactId>
         <version>3.1.0</version>
         <configuration>
-          <executable>C:\Program Files\GnuPG\bin\gpg.exe</executable>
+          <executable>D:\Program Files\GnuPG\bin\gpg.exe</executable>
           <keyname>ollamabybot</keyname>
         </configuration>
         <executions>
@@ -124,7 +124,7 @@
         <version>0.4.0</version>
         <extensions>true</extensions>
         <configuration>
-          <publishingServerId>central</publishingServerId>
+          <publishingServerId>central2</publishingServerId>
           <tokenAuth>true</tokenAuth>
           <autoPublish>true</autoPublish>
           <waitUntil>published</waitUntil>
