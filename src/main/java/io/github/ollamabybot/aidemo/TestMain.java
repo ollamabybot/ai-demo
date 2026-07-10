@@ -1,4 +1,4 @@
-package io.github.zhf101.deploydemo;
+package io.github.ollamabybot.aidemo;
 
 public class TestMain {
     public static void main(String[] args) {
